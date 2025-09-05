@@ -1,0 +1,27 @@
+[project]
+name = "uv-ruff-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.3",
+    "requests>=2.32.4",
+    "torch>=2.7.1",
+    "torchaudio>=2.7.1",
+    "torchvision>=0.22.1",
+    "validators>=0.35.0",
+]
+
+[tool.ruff]
+# Set the maximum line length to 79.
+line-length = 79
+
+[tool.ruff.lint]
+# Add the `line-too-long` rule to the enforced rule set.
+extend-select = [
+    "E501", # Line not too long
+    "B017", # Exceptions; not bare
+    "D403", # Docstring; first word not uncapitalized
+    "D404" # Docstring; first word not 'this'
+    ]
